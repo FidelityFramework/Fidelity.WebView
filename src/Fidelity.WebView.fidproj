@@ -1,0 +1,14 @@
+[package]
+name = "Fidelity.WebView"
+version = "0.1.0"
+authors = ["SpeakEZ Technologies"]
+description = "High-level WebView integration for Fidelity Desktop applications."
+
+[build]
+sources = [
+    "Fidelity.WebView.fs"
+]
+
+[dependencies]
+fidelity_platform = { path = "../../Fidelity.Platform/Linux_x86_64" }
+barewire = { path = "../../BAREWire/src" }
